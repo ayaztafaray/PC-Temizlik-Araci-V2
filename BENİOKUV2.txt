@@ -1,0 +1,45 @@
+======================================================
+     @ayaztafaray - PC OPTIMIZER PRO [V2.0]
+======================================================
+
+Bu araç, bilgisayarınızı derinlemesine temizlemek, oyunlardaki 
+takılmaları (stuttering) azaltmak ve disk alanınızı boşaltmak 
+için geliştirilmiş profesyonel bir optimizasyon scriptidir.
+
+------------------------------------------------------
+[🚀] V2.0 YENİLİKLERİ
+------------------------------------------------------
+- GPU Shader Cache Temizliği (NVIDIA & DirectX).
+- Gelişmiş RAM ve Ağ Önbelleği sıfırlama.
+- Otomatik Masaüstü/Explorer yenileme.
+- İşlem sonrası isteğe bağlı yeniden başlatma seçeneği.
+
+------------------------------------------------------
+[!] ÖNEMLİ KULLANIM TALİMATI
+------------------------------------------------------
+1. "temizle.bat" dosyasına SAĞ TIKLAYIN.
+2. "YÖNETİCİ OLARAK ÇALIŞTIR" seçeneğini seçin. 
+   (Yönetici izni olmadan sistem klasörlerini temizleyemez.)
+3. İşlem sırasında Windows Gezgini (Explorer) kısa süreliğine 
+   kapanıp açılacaktır, endişelenmeyin.
+
+------------------------------------------------------
+[🛡️] GÜVENLİK VE ŞEFFAFLIK
+------------------------------------------------------
+Bu yazılım %100 açık kaynaklıdır. İçerisinde herhangi bir 
+zararlı kod veya dış bağlantı bulunmaz. Sadece Windows'un 
+kendi güvenli komutlarını (del, rd, ipconfig, wevtutil vb.) 
+kullanarak temizlik yapar. Kodları incelemek için dosyayı 
+Not Defteri ile açabilirsiniz.
+
+------------------------------------------------------
+[🔗] İLETİŞİM VE DESTEK
+------------------------------------------------------
+Her türlü soru ve destek için:
+Instagram: @ayaztafaray
+GitHub: github.com/ayaztafaray
+Discord: discord.com/users/ayaztafaray
+
+Emeğe saygı için GitHub üzerinden projeye "Star" (Yıldız) 
+vermeyi ve takip etmeyi unutmayın!
+======================================================
